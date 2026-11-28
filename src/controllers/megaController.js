@@ -1,0 +1,15 @@
+import * as s from '../services/pedidoService.js';
+export const mios = (r) => s.mios(r.user);
+export const ultimo = (r) => s.ultimo(r.user);
+export const obtener = (r) => s.obtener(r.user, r.params.id);
+export const crear = (r) => s.crear(r.user, r.body);
+export const actualizar = (r) => s.actualizar(r.user, r.params.id, r.body);
+export const cancelar = (r) => s.cancelar(r.user, r.params.id);
+export const boleta = (r) => s.boleta(r.user, r.params.id);
+export const panelListar = () => s.panelListar();
+export const panelCrear = (r) => s.panelCrear(r.user, r.body);
+export const panelActualizar = (r) => s.panelActualizar(r.user, r.params.id, r.body);
+export const panelEliminar = (r) => s.panelEliminar(r.user, r.params.id);
+export const reparto = () => s.reparto();
+export const despachar = (r) => s.despachar(r.params.id);
+export const cobros = (r) => s.cobros(r.user);
